@@ -1,26 +1,15 @@
 import type { Metadata } from 'next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import { Analytics } from '@vercel/analytics/next';
-import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
-  subsets: ['latin'],
-});
-
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
-  subsets: ['latin'],
-});
-
 export const metadata: Metadata = {
-  title: 'Imran Siddiqui — Frontend Developer | React, Next.js',
+  title: 'Mohd Imran — Frontend-Focused Full-Stack Engineer',
   description:
-    'Portfolio of Imran Siddiqui, a Frontend Developer specializing in React and TypeScript.',
+    'Portfolio of Mohd Imran, a frontend-focused full-stack engineer building fast, scalable web and mobile products with React, Next.js, TypeScript, and Laravel.',
   openGraph: {
-    title: 'Imran Siddiqui — Frontend Developer',
-    description: 'Explore my portfolio, skills, and professional projects.',
+    title: 'Mohd Imran — Frontend-Focused Full-Stack Engineer',
+    description: 'Explore selected work, professional experience, and engineering skills.',
     url: 'https://imransiddiqui.info',
     images: [
       {
@@ -32,8 +21,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Imran Siddiqui — Frontend Developer',
-    description: 'Explore my portfolio, skills, and professional projects.',
+    title: 'Mohd Imran — Frontend-Focused Full-Stack Engineer',
+    description: 'Explore selected work, professional experience, and engineering skills.',
     images: ['https://imransiddiqui.info/og-image.jpeg'],
   },
 };
@@ -45,7 +34,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+      <body>
         {children} <SpeedInsights />
         <Analytics />
       </body>
