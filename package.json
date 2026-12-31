@@ -23,7 +23,7 @@
   },
   "author": "Mohd Imran",
   "repository": "https://github.com/Imran-Siddiquii/portfolio",
-  "homepage": "https://yourportfolio.com",
+  "homepage": "https://imransiddiqui.space",
   "dependencies": {
     "@vercel/analytics": "^1.5.0",
     "@vercel/speed-insights": "^1.2.0",
